@@ -1,0 +1,388 @@
+{:lang :min,
+ :book :1-corinthians,
+ :chapter 6,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z",
+  17 "2026-10-12T17:53:41.232111117Z",
+  18 "2026-10-12T17:53:41.232111117Z",
+  19 "2026-10-12T17:53:41.232111117Z",
+  20 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τολμᾷ" "barani"]
+   ["τις" "saurang"]
+   ["ὑμῶν" "ambo kamu"]
+   ["πρᾶγμα" "urusan"]
+   ["ἔχων" "punyo"]
+   ["πρὸς" "kapado"]
+   ["τὸν" "[art.]"]
+   ["ἕτερον" "urang lain"]
+   ["κρίνεσθαι" "mahakimi"]
+   ["ἐπὶ" "di"]
+   ["τῶν" "[art.]"]
+   ["ἀδίκων," "urang indak adil"]
+   ["καὶ" "jo"]
+   ["οὐχὶ" "bukannyo"]
+   ["ἐπὶ" "di"]
+   ["τῶν" "[art.]"]
+   ["ἁγίων;" "urang-urang suci"]],
+  2
+  [["ἢ" "apo"]
+   ["οὐκ" "indak"]
+   ["οἴδατε" "tahu"]
+   ["ὅτι" "bahwa"]
+   ["οἱ" "[art.]"]
+   ["ἅγιοι" "urang-urang suci"]
+   ["τὸν" "[art.]"]
+   ["κόσμον" "dunia"]
+   ["κρινοῦσιν;" "ka mangadili"]
+   ["καὶ" "jo"]
+   ["εἰ" "kok"]
+   ["ἐν" "di"]
+   ["ὑμῖν" "ambo kamu"]
+   ["κρίνεται" "diadili"]
+   ["ὁ" "[art.]"]
+   ["κόσμος," "dunia"]
+   ["ἀνάξιοί" "indak layak"]
+   ["ἐστε" "adolah kamu"]
+   ["κριτηρίων" "mahkamah"]
+   ["ἐλαχίστων;" "paliang ketek"]],
+  3
+  [["οὐκ" "indak"]
+   ["οἴδατε" "tahu"]
+   ["ὅτι" "bahwa"]
+   ["ἀγγέλους" "malaikat-malaikat"]
+   ["κρινοῦμεν," "kami ka mangadili"]
+   ["μήτιγε" "apolai lai"]
+   ["βιωτικά;" "urusan dunia"]],
+  4
+  [["βιωτικὰ" "urusan dunia"]
+   ["μὲν" "sabana"]
+   ["οὖν" "maka"]
+   ["κριτήρια" "mahkamah"]
+   ["ἐὰν" "kok"]
+   ["ἔχητε," "punyo"]
+   ["τοὺς" "[art.]"]
+   ["ἐξουθενημένους" "urang nan dipandang ringkeh"]
+   ["ἐν" "di"]
+   ["τῇ" "[art.]"]
+   ["ἐκκλησίᾳ" "jamaah"]
+   ["τούτους" "urang-urang iko"]
+   ["καθίζετε;" "kamu manduduakkan"]],
+  5
+  [["πρὸς" "untuak"]
+   ["ἐντροπὴν" "kamanuan"]
+   ["ὑμῖν" "ambo kamu"]
+   ["λέγω." "ambo bakato"]
+   ["οὕτως" "saparti ko"]
+   ["οὐκ" "indak"]
+   ["ἔνι" "ado"]
+   ["ἐν" "di"]
+   ["ὑμῖν" "ambo kamu"]
+   ["οὐδεὶς" "indak saurang pun"]
+   ["σοφὸς" "urang pandai"]
+   ["ὃς" "nan"]
+   ["δυνήσεται" "dapek"]
+   ["διακρῖναι" "mamutuih"]
+   ["ἀνὰ" "di tangah-tangah"]
+   ["μέσον" "tangah"]
+   ["τοῦ" "[art.]"]
+   ["ἀδελφοῦ" "saudaronyo"]
+   ["αὐτοῦ;" "inyo"]],
+  6
+  [["ἀλλὰ" "tapi"]
+   ["ἀδελφὸς" "saudara"]
+   ["μετὰ" "jo"]
+   ["ἀδελφοῦ" "saudaranyo"]
+   ["κρίνεται," "diadili"]
+   ["καὶ" "jo"]
+   ["τοῦτο" "iko"]
+   ["ἐπὶ" "di"]
+   ["ἀπίστων;" "urang-urang nan indak picayo"]],
+  7
+  [["ἤδη" "kini"]
+   ["μὲν" "sabana"]
+   ["ὅλως" "sacaro kasaluruahan"]
+   ["ἥττημα" "kakalahan"]
+   ["ὑμῖν" "ambo kamu"]
+   ["ἐστίν," "adolah"]
+   ["ὅτι" "bahwa"]
+   ["κρίματα" "pakaro"]
+   ["ἔχετε" "kamu punyo"]
+   ["μεθ'" "jo"]
+   ["ἑαυτῶν." "urang awak surang"]
+   ["διατί" "baa"]
+   ["οὐχὶ" "bukannyo"]
+   ["μᾶλλον" "labiah elok"]
+   ["ἀδικεῖσθε;" "dirugikan"]
+   ["διατί" "baa"]
+   ["οὐχὶ" "bukannyo"]
+   ["μᾶλλον" "labiah elok"]
+   ["ἀποστερεῖσθε;" "dirampok"]],
+  8
+  [["ἀλλὰ" "tapi"]
+   ["ὑμεῖς" "kamu"]
+   ["ἀδικεῖτε" "malakukan kajahatan"]
+   ["καὶ" "jo"]
+   ["ἀποστερεῖτε," "marampok"]
+   ["καὶ" "jo"]
+   ["τοῦτο" "iko"]
+   ["ἀδελφούς." "urang-urang saudara"]],
+  9
+  [["ἢ" "apo"]
+   ["οὐκ" "indak"]
+   ["οἴδατε" "tahu"]
+   ["ὅτι" "bahwa"]
+   ["ἄδικοι" "urang-urang indak adil"]
+   ["θεοῦ" "Allah"]
+   ["βασιλείαν" "karajaan"]
+   ["οὐ" "indak"]
+   ["κληρονομήσουσιν;" "ka manaruih warisan"]
+   ["μὴ" "jan"]
+   ["πλανᾶσθε·" "kamu tasasaik"]
+   ["οὔτε" "bukan juo"]
+   ["πόρνοι" "urang palacur"]
+   ["οὔτε" "bukan juo"]
+   ["εἰδωλολάτραι" "panyambah barhala"]
+   ["οὔτε" "bukan juo"]
+   ["μοιχοὶ" "urang gandueng"]
+   ["οὔτε" "bukan juo"]
+   ["μαλακοὶ" "urang lambuak"]
+   ["οὔτε" "bukan juo"]
+   ["ἀρσενοκοῖται" "urang lampuih laki"]],
+  10
+  [["οὔτε" "bukan juo"]
+   ["κλέπται" "pamacak"]
+   ["οὔτε" "bukan juo"]
+   ["πλεονέκται," "urang rakus"]
+   ["οὐ" "indak"]
+   ["μέθυσοι," "pandoto"]
+   ["οὐ" "indak"]
+   ["λοίδοροι," "pancaiho"]
+   ["οὐχ" "indak"]
+   ["ἅρπαγες" "urang rampok"]
+   ["βασιλείαν" "karajaan"]
+   ["θεοῦ" "Allah"]
+   ["κληρονομήσουσιν." "ka manaruih warisan"]],
+  11
+  [["καὶ" "jo"]
+   ["ταῦτά" "iko"]
+   ["τινες" "babarapo urang"]
+   ["ἦτε·" "urang tu alah"]
+   ["ἀλλὰ" "tapi"]
+   ["ἀπελούσασθε," "urang tu alah dimandikan"]
+   ["ἀλλὰ" "tapi"]
+   ["ἡγιάσθητε," "urang tu alah disucikan"]
+   ["ἀλλὰ" "tapi"]
+   ["ἐδικαιώθητε" "urang tu alah dibenarkan"]
+   ["ἐν" "di dalam"]
+   ["τῷ" "[art.]"]
+   ["ὀνόματι" "namo"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Tuhan"]
+   ["Ἰησοῦ" "Yesus"]
+   ["Χριστοῦ" "Kristus"]
+   ["καὶ" "jo"]
+   ["ἐν" "di dalam"]
+   ["τῷ" "[art.]"]
+   ["πνεύματι" "Roh"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Allah"]
+   ["ἡμῶν." "ambo nyo"]],
+  12
+  [["Πάντα" "sagalo sasuatu"]
+   ["μοι" "kapado ambo"]
+   ["ἔξεστιν," "diizinkan"]
+   ["ἀλλ'" "tapi"]
+   ["οὐ" "indak"]
+   ["πάντα" "sagalo sasuatu"]
+   ["συμφέρει." "mambao kabaikan"]
+   ["πάντα" "sagalo susuatu"]
+   ["μοι" "kapado ambo"]
+   ["ἔξεστιν," "diizinkan"]
+   ["ἀλλ'" "tapi"]
+   ["οὐκ" "indak"]
+   ["ἐγὼ" "ambo"]
+   ["ἐξουσιασθήσομαι" "ambo ka dikuasoi"]
+   ["ὑπό" "deak"]
+   ["τινος." "sesuatu"]],
+  13
+  [["τὰ" "[art.]"]
+   ["βρώματα" "makanan"]
+   ["τῇ" "[art.]"]
+   ["κοιλίᾳ," "paruik"]
+   ["καὶ" "jo"]
+   ["ἡ" "[art.]"]
+   ["κοιλία" "paruik"]
+   ["τοῖς" "[art.]"]
+   ["βρώμασιν·" "makanan"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "sadangkan"]
+   ["θεὸς" "Allah"]
+   ["καὶ" "jo"]
+   ["ταύτην" "i ko"]
+   ["καὶ" "jo"]
+   ["ταῦτα" "i ko"]
+   ["καταργήσει." "akan mambuek indak bapuna"]
+   ["τὸ" "[art.]"]
+   ["δὲ" "sadangkan"]
+   ["σῶμα" "badan"]
+   ["οὐ" "indak"]
+   ["τῇ" "[art.]"]
+   ["πορνείᾳ" "pancaroan"]
+   ["ἀλλὰ" "malainkan"]
+   ["τῷ" "[art.]"]
+   ["κυρίῳ," "Tuhan"]
+   ["καὶ" "jo"]
+   ["ὁ" "[art.]"]
+   ["κύριος" "Tuhan"]
+   ["τῷ" "[art.]"]
+   ["σώματι·" "badan"]],
+  14
+  [["ὁ" "[art.]"]
+   ["δὲ" "sadangkan"]
+   ["θεὸς" "Allah"]
+   ["καὶ" "jo"]
+   ["τὸν" "[art.]"]
+   ["κύριον" "Tuhan"]
+   ["ἤγειρεν" "alun bangkikkan"]
+   ["καὶ" "jo"]
+   ["ἡμᾶς" "urang awak"]
+   ["ἐξεγερεῖ" "akan bangkikkan baliak"]
+   ["διὰ" "malalui"]
+   ["τῆς" "[art.]"]
+   ["δυνάμεως" "kakuasoan"]
+   ["αὐτοῦ." "-Nyo"]],
+  15
+  [["οὐκ" "indak"]
+   ["οἴδατε" "kalian tau"]
+   ["ὅτι" "bahwasanyo"]
+   ["τὰ" "[art.]"]
+   ["σώματα" "badan-badan"]
+   ["ὑμῶν" "kalian"]
+   ["μέλη" "anggota-anggota"]
+   ["Χριστοῦ" "Kristus"]
+   ["ἐστιν;" "adolah"]
+   ["ἄρας" "maambiak"]
+   ["οὖν" "makonyo"]
+   ["τὰ" "[art.]"]
+   ["μέλη" "anggota-anggota"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Kristus"]
+   ["ποιήσω" "ambo ka jadian"]
+   ["πόρνης" "palacur"]
+   ["μέλη;" "anggota-anggota"]
+   ["μὴ" "un indak"]
+   ["γένοιτο." "sapakaiknyo"]],
+  16
+  [["ἢ" "atau"]
+   ["οὐκ" "indak"]
+   ["οἴδατε" "kalian tau"]
+   ["ὅτι" "bahwasanyo"]
+   ["ὁ" "[art.]"]
+   ["κολλώμενος" "nan malakek diri"]
+   ["τῇ" "[art.]"]
+   ["πόρνῃ" "palacur"]
+   ["ἓν" "satu"]
+   ["σῶμά" "badan"]
+   ["ἐστιν;" "adolah"]
+   ["ἔσονται" "akan manjadi"]
+   ["γάρ," "karano"]
+   ["φησίν," "dikatoannyo"]
+   ["οἱ" "[art.]"]
+   ["δύο" "duo"]
+   ["εἰς" "manjadi"]
+   ["σάρκα" "dagiang"]
+   ["μίαν." "satu"]],
+  17
+  [["ὁ" "[art.]"]
+   ["δὲ" "sadangkan"]
+   ["κολλώμενος" "nan malakek diri"]
+   ["τῷ" "[art.]"]
+   ["κυρίῳ" "Tuhan"]
+   ["ἓν" "satu"]
+   ["πνεῦμά" "Roh"]
+   ["ἐστιν." "adolah"]],
+  18
+  [["φεύγετε" "Lari-lari lah kau ilakkan"]
+   ["τὴν" "[art.]"]
+   ["πορνείαν·" "zina"]
+   ["πᾶν" "sagalo"]
+   ["ἁμάρτημα" "doso"]
+   ["ὃ" "nan"]
+   ["ἐὰν" "kok"]
+   ["ποιήσῃ" "dibuek"]
+   ["ἄνθρωπος" "urang"]
+   ["ἐκτὸς" "dipenyo dari"]
+   ["τοῦ" "[art.]"]
+   ["σώματός" "badan"]
+   ["ἐστιν," "adolah"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "tapi"]
+   ["πορνεύων" "nan ba-zina"]
+   ["εἰς" "ka dalam"]
+   ["τὸ" "[art.]"]
+   ["ἴδιον" "sarupo"]
+   ["σῶμα" "badan"]
+   ["ἁμαρτάνει." "badoso"]],
+  19
+  [["ἢ" "Atau"]
+   ["οὐκ" "indak"]
+   ["οἴδατε" "tahu"]
+   ["ὅτι" "bahwasanyo"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "badan"]
+   ["ὑμῶν" "sanak"]
+   ["ναὸς" "baitullah"]
+   ["τοῦ" "[art.]"]
+   ["ἐν" "di dalam"]
+   ["ὑμῖν" "sanak"]
+   ["ἁγίου" "suci"]
+   ["πνεύματός" "Roh"]
+   ["ἐστιν," "adolah"]
+   ["οὗ" "nan"]
+   ["ἔχετε" "sanak punyo"]
+   ["ἀπὸ" "dari"]
+   ["θεοῦ," "Allah"]
+   ["καὶ" "jo"]
+   ["οὐκ" "indak"]
+   ["ἐστὲ" "sanak adolah"]
+   ["ἑαυτῶν;" "ampun sanak surang"]],
+  20
+  [["ἠγοράσθητε" "sanak alah dibali"]
+   ["γὰρ" "karano"]
+   ["τιμῆς·" "harago"]
+   ["δοξάσατε" "mamuliahi lah"]
+   ["δὴ" "kiranyo"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Allah"]
+   ["ἐν" "di dalam"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "badan"]
+   ["ὑμῶν." "sanak"]]}}

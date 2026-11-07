@@ -1,0 +1,266 @@
+{:lang :min,
+ :book :1-corinthians,
+ :chapter 8,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Περὶ" "tantangan"]
+   ["δὲ" "sananjak"]
+   ["τῶν" "[art.]"]
+   ["εἰδωλοθύτων," "sambiahan patuang"]
+   ["οἴδαμεν" "ami tahu"]
+   ["ὅτι" "bahaso"]
+   ["πάντες" "sadoalah"]
+   ["γνῶσιν" "kailmuan"]
+   ["ἔχομεν." "ami punyo"]
+   ["ἡ" "[art.]"]
+   ["γνῶσις" "kailmuan"]
+   ["φυσιοῖ," "mambanggakan"]
+   ["ἡ" "[art.]"]
+   ["δὲ" "sananjak"]
+   ["ἀγάπη" "kasihi"]
+   ["οἰκοδομεῖ." "mambangun"]],
+  2
+  [["εἴ" "kok"]
+   ["τις" "urang"]
+   ["δοκεῖ" "mangiro"]
+   ["ἐγνωκέναι" "lah tahu"]
+   ["τι," "sesuatu"]
+   ["οὔπω" "alun"]
+   ["ἔγνω" "inio tahu"]
+   ["καθὼς" "sapatuto"]
+   ["δεῖ" "musti"]
+   ["γνῶναι·" "untuak tahu"]],
+  3
+  [["εἰ" "kok"]
+   ["δέ" "sananjak"]
+   ["τις" "urang"]
+   ["ἀγαπᾷ" "mangasihi"]
+   ["τὸν" "[art.]"]
+   ["θεόν," "Allah"]
+   ["οὗτος" "urang tu"]
+   ["ἔγνωσται" "dikanal"]
+   ["ὑπ'" "deak"]
+   ["αὐτοῦ." "inyo"]],
+  4
+  [["περὶ" "tantangan"]
+   ["τῆς" "[art.]"]
+   ["βρώσεως" "makanan"]
+   ["οὖν" "mako"]
+   ["τῶν" "[art.]"]
+   ["εἰδωλοθύτων" "sambiahan patuang"]
+   ["οἴδαμεν" "ami tahu"]
+   ["ὅτι" "bahaso"]
+   ["οὐδὲν" "indak ado"]
+   ["εἴδωλον" "patuang"]
+   ["ἐν" "di"]
+   ["κόσμῳ," "dunia"]
+   ["καὶ" "jo"]
+   ["ὅτι" "bahaso"]
+   ["οὐδεὶς" "indak ado"]
+   ["θεὸς" "Allah"]
+   ["εἰ" "kok"]
+   ["μὴ" "indak"]
+   ["εἷς." "ciek"]],
+  5
+  [["καὶ" "jo"]
+   ["γὰρ" "sabab"]
+   ["εἴπερ" "kok memang"]
+   ["εἰσὶν" "ado"]
+   ["λεγόμενοι" "dinamoan"]
+   ["θεοὶ" "tuhan-tujuan"]
+   ["εἴτε" "bailai"]
+   ["ἐν" "di"]
+   ["οὐρανῷ" "langik"]
+   ["εἴτε" "bailai"]
+   ["ἐπὶ" "di ateh"]
+   ["γῆς," "bumi"]
+   ["ὥσπερ" "sarupo"]
+   ["εἰσὶν" "ado"]
+   ["θεοὶ" "tuhan-tujuan"]
+   ["πολλοὶ" "banyak"]
+   ["καὶ" "jo"]
+   ["κύριοι" "tuan-tuan"]
+   ["πολλοί," "banyak"]],
+  6
+  [["ἀλλ'" "namun"]
+   ["ἡμῖν" "kapado ambo sumando"]
+   ["εἷς" "ciek"]
+   ["θεὸς" "Allah"]
+   ["ὁ" "[art.]"]
+   ["πατήρ," "Ayah"]
+   ["ἐξ" "dari"]
+   ["οὗ" "nan"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "sadoalahnyo"]
+   ["καὶ" "jo"]
+   ["ἡμεῖς" "ambo sumando"]
+   ["εἰς" "ka"]
+   ["αὐτόν," "inyo"]
+   ["καὶ" "jo"]
+   ["εἷς" "ciek"]
+   ["κύριος" "Tuhan"]
+   ["Ἰησοῦς" "Yesus"]
+   ["Χριστός," "Kristus"]
+   ["δι'" "malalui"]
+   ["οὗ" "nan"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "sadoalahnyo"]
+   ["καὶ" "jo"]
+   ["ἡμεῖς" "ambo sumando"]
+   ["δι'" "malalui"]
+   ["αὐτοῦ." "inyo"]],
+  7
+  [["ἀλλ'" "namun"]
+   ["οὐκ" "indak"]
+   ["ἐν" "di"]
+   ["πᾶσιν" "sadoalah urang"]
+   ["ἡ" "[art.]"]
+   ["γνῶσις·" "kailmuan"]
+   ["τινὲς" "sarang urang"]
+   ["δὲ" "sananjak"]
+   ["τῇ" "[art.]"]
+   ["συνηθείᾳ" "kabiasoan"]
+   ["ἕως" "sampai"]
+   ["ἄρτι" "kini"]
+   ["τοῦ" "[art.]"]
+   ["εἰδώλου" "patuang"]
+   ["ὡς" "sarupo"]
+   ["εἰδωλόθυτον" "sambiahan patuang"]
+   ["ἐσθίουσιν," "makannyo"]
+   ["καὶ" "jo"]
+   ["ἡ" "[art.]"]
+   ["συνείδησις" "kasantani"]
+   ["αὐτῶν" "urang tu"]
+   ["ἀσθενὴς" "lunyo"]
+   ["οὖσα" "ado"]
+   ["μολύνεται." "tarumik"]],
+  8
+  [["βρῶμα" "makanan"]
+   ["δὲ" "sananjak"]
+   ["ἡμᾶς" "ambo sumando"]
+   ["οὐ" "indak"]
+   ["παραστήσει" "mampa­oreh"]
+   ["τῷ" "[art.]"]
+   ["θεῷ·" "Allah"]
+   ["οὔτε" "indak juo"]
+   ["ἐὰν" "kok"]
+   ["φάγωμεν" "makan"]
+   ["περισσεύομεν," "labiah"]
+   ["οὔτε" "indak juo"]
+   ["ἐὰν" "kok"]
+   ["μὴ" "indak"]
+   ["φάγωμεν" "makan"]
+   ["ὑστερούμεθα." "kurang"]],
+  9
+  [["βλέπετε" "caliaklah"]
+   ["δὲ" "tapi"]
+   ["μήπως" "aso-aso jangan sampai"]
+   ["ἡ" "[art.]"]
+   ["ἐξουσία" "kakuasaan"]
+   ["ὑμῶν" "ambo urang"]
+   ["αὕτη" "ko"]
+   ["πρόσκομμα" "baua tajam"]
+   ["γένηται" "manjadi"]
+   ["τοῖς" "[art.]"]
+   ["ἀσθενέσιν." "urang nan lamah"]],
+  10
+  [["ἐὰν" "kalau"]
+   ["γάρ" "sabab"]
+   ["τις" "sasaurang"]
+   ["ἴδῃ" "maliek"]
+   ["σὲ" "ang"]
+   ["τὸν" "[art.]"]
+   ["ἔχοντα" "punyo"]
+   ["γνῶσιν" "pangetahuan"]
+   ["ἐν" "di"]
+   ["εἰδωλίῳ" "kuil barhala"]
+   ["κατακείμενον," "lalu duduak makan"]
+   ["οὐχὶ" "indakkek"]
+   ["ἡ" "[art.]"]
+   ["συνείδησις" "angek batinnyo"]
+   ["αὐτοῦ" "inyo"]
+   ["ἀσθενοῦς" "nan lamah"]
+   ["ὄντος" "ado"]
+   ["οἰκοδομηθήσεται" "akan dibangunkan"]
+   ["εἰς" "ka dalam"]
+   ["τὸ" "[art.]"]
+   ["τὰ" "[art.]"]
+   ["εἰδωλόθυτα" "makanan babali ka barhala"]
+   ["ἐσθίειν;" "untuak makan"]],
+  11
+  [["ἀπόλλυται" "binaso"]
+   ["γὰρ" "sabab"]
+   ["ὁ" "[art.]"]
+   ["ἀσθενῶν" "nan lamah"]
+   ["ἐν" "di dalam"]
+   ["τῇ" "[art.]"]
+   ["σῇ" "ang"]
+   ["γνώσει," "pangetahuan"]
+   ["ὁ" "[art.]"]
+   ["ἀδελφὸς" "saudaro"]
+   ["δι'" "malalui"]
+   ["ὃν" "nan"]
+   ["Χριστὸς" "Kristuih"]
+   ["ἀπέθανεν." "alah maningga"]],
+  12
+  [["οὕτως" "demikian pulo"]
+   ["δὲ" "tapi"]
+   ["ἁμαρτάνοντες" "nak bakaduso"]
+   ["εἰς" "ka"]
+   ["τοὺς" "[art.]"]
+   ["ἀδελφοὺς" "saudaro-saudaro"]
+   ["καὶ" "jo"]
+   ["τύπτοντες" "manampar"]
+   ["αὐτῶν" "urang tu"]
+   ["τὴν" "[art.]"]
+   ["συνείδησιν" "angek batin"]
+   ["ἀσθενοῦσαν" "nan lamah"]
+   ["εἰς" "ka"]
+   ["Χριστὸν" "Kristuih"]
+   ["ἁμαρτάνετε." "ang urang bakaduso"]],
+  13
+  [["διόπερ" "dek karano itu"]
+   ["εἰ" "kalau"]
+   ["βρῶμα" "makanan"]
+   ["σκανδαλίζει" "mahampok-an"]
+   ["τὸν" "[art.]"]
+   ["ἀδελφόν" "saudaro"]
+   ["μου," "ambo"]
+   ["οὐ" "indak"]
+   ["μὴ" "jangan"]
+   ["φάγω" "ambo makan"]
+   ["κρέα" "dagiang"]
+   ["εἰς" "salamo-lamo"]
+   ["τὸν" "[art.]"]
+   ["αἰῶνα," "zaman"]
+   ["ἵνα" "supayo"]
+   ["μὴ" "jangan"]
+   ["τὸν" "[art.]"]
+   ["ἀδελφόν" "saudaro"]
+   ["μου" "ambo"]
+   ["σκανδαλίσω." "mahampok-an"]]}}

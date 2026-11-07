@@ -1,0 +1,263 @@
+{:lang :min,
+ :book :1-corinthians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὅλως" "sakali pun indak"]
+   ["ἀκούεται" "tadoanga"]
+   ["ἐν" "di dalam"]
+   ["ὑμῖν" "ka dalam kalian"]
+   ["πορνεία," "pancarunan"]
+   ["καὶ" "jo"]
+   ["τοιαύτη" "sarupo ko"]
+   ["πορνεία" "pancarunan"]
+   ["ἥτις" "nan"]
+   ["οὐδὲ" "indak ado"]
+   ["ἐν" "di antaro"]
+   ["τοῖς" "[art.]"]
+   ["ἔθνεσιν," "bangso-bangso kafir"]
+   ["ὥστε" "sampai"]
+   ["γυναῖκά" "bini"]
+   ["τινα" "saurang"]
+   ["τοῦ" "[art.]"]
+   ["πατρὸς" "apak"]
+   ["ἔχειν." "diambiaknyo"]],
+  2
+  [["καὶ" "jo"]
+   ["ὑμεῖς" "kalian"]
+   ["πεφυσιωμένοι" "angkuahnyo"]
+   ["ἐστέ," "adolah kalian"]
+   ["καὶ" "jo"]
+   ["οὐχὶ" "indak"]
+   ["μᾶλλον" "labiah elok"]
+   ["ἐπενθήσατε," "kalian baminyaknyo"]
+   ["ἵνα" "supayo"]
+   ["ἀρθῇ" "dipaiyo"]
+   ["ἐκ" "dari"]
+   ["μέσου" "tangah"]
+   ["ὑμῶν" "kalian"]
+   ["ὁ" "[art.]"]
+   ["τὸ" "[art.]"]
+   ["ἔργον" "parbuatan"]
+   ["τοῦτο" "ko"]
+   ["πράξας;" "nan mambueknyo"]],
+  3
+  [["ἐγὼ" "ambo"]
+   ["μὲν" "sacaro"]
+   ["γάρ," "karano"]
+   ["ἀπὼν" "indak hadia"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "badan"]
+   ["παρὼν" "hadia"]
+   ["δὲ" "tapi"]
+   ["τῷ" "[art.]"]
+   ["πνεύματι," "roh"]
+   ["ἤδη" "kini alah"]
+   ["κέκρικα" "alah mukasuik ambo"]
+   ["ὡς" "sarupo"]
+   ["παρὼν" "hadia"]
+   ["τὸν" "[art.]"]
+   ["οὕτως" "demikian"]
+   ["τοῦτο" "ko"]
+   ["κατεργασάμενον" "nan alah dihasilannyo"]],
+  4
+  [["ἐν" "dalam"]
+   ["τῷ" "[art.]"]
+   ["ὀνόματι" "namo"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Tuhan"]
+   ["Ἰησοῦ," "Yesus"]
+   ["συναχθέντων" "kok kalian bakumpuah"]
+   ["ὑμῶν" "kalian"]
+   ["καὶ" "jo"]
+   ["τοῦ" "[art.]"]
+   ["ἐμοῦ" "ambo"]
+   ["πνεύματος" "roh"]
+   ["σὺν" "basamo"]
+   ["τῇ" "[art.]"]
+   ["δυνάμει" "kakuatan"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Tuhan"]
+   ["ἡμῶν" "kito"]
+   ["Ἰησοῦ," "Yesus"]],
+  5
+  [["παραδοῦναι" "untuak manyarahan"]
+   ["τὸν" "[art.]"]
+   ["τοιοῦτον" "urang sarupo ko"]
+   ["τῷ" "kapado"]
+   ["σατανᾷ" "Satan"]
+   ["εἰς" "untuak"]
+   ["ὄλεθρον" "karusakan"]
+   ["τῆς" "[art.]"]
+   ["σαρκός," "dagiang"]
+   ["ἵνα" "supayo"]
+   ["τὸ" "[art.]"]
+   ["πνεῦμα" "roh"]
+   ["σωθῇ" "slamat"]
+   ["ἐν" "pado"]
+   ["τῇ" "[art.]"]
+   ["ἡμέρᾳ" "ari"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Tuhan"]
+   ["Ἰησοῦ." "Yesus"]],
+  6
+  [["Οὐ" "indak"]
+   ["καλὸν" "elok"]
+   ["τὸ" "[art.]"]
+   ["καύχημα" "kabanggaan"]
+   ["ὑμῶν." "kalian"]
+   ["οὐκ" "indak"]
+   ["οἴδατε" "kalian tau"]
+   ["ὅτι" "bahaso"]
+   ["μικρὰ" "saketek"]
+   ["ζύμη" "ragi"]
+   ["ὅλον" "sado"]
+   ["τὸ" "[art.]"]
+   ["φύραμα" "adonan"]
+   ["ζυμοῖ;" "maramiaknyo"]],
+  7
+  [["ἐκκαθάρατε" "barasiahkan"]
+   ["τὴν" "[art.]"]
+   ["παλαιὰν" "lamo"]
+   ["ζύμην," "ragi"]
+   ["ἵνα" "supayo"]
+   ["ἦτε" "kalian manjadi"]
+   ["νέον" "baru"]
+   ["φύραμα," "adonan"]
+   ["καθώς" "sarupo"]
+   ["ἐστε" "kalian adolah"]
+   ["ἄζυμοι·" "indak bā-ragi"]
+   ["καὶ" "jo"]
+   ["γὰρ" "karano"]
+   ["τὸ" "[art.]"]
+   ["πάσχα" "Paskah"]
+   ["ἡμῶν" "kito"]
+   ["ἐτύθη" "alah dikorbankan"]
+   ["Χριστός·" "Kristus"]],
+  8
+  [["ὥστε" "maka"]
+   ["ἑορτάζωμεν," "marilah kito marayoan pesta"]
+   ["μὴ" "indak"]
+   ["ἐν" "dalam"]
+   ["ζύμῃ" "ragi"]
+   ["παλαιᾷ" "lamo"]
+   ["μηδὲ" "indak pulo"]
+   ["ἐν" "dalam"]
+   ["ζύμῃ" "ragi"]
+   ["κακίας" "kajahatan"]
+   ["καὶ" "jo"]
+   ["πονηρίας," "kakarangan"]
+   ["ἀλλ'" "tapi"]
+   ["ἐν" "dalam"]
+   ["ἀζύμοις" "nan indak bā-ragi"]
+   ["εἰλικρινίας" "kaduluarsan"]
+   ["καὶ" "jo"]
+   ["ἀληθείας." "kabanaran"]],
+  9
+  [["Ἔγραψα" "ambo alah manulih"]
+   ["ὑμῖν" "kapado kalian"]
+   ["ἐν" "di"]
+   ["τῇ" "[art.]"]
+   ["ἐπιστολῇ" "surek"]
+   ["μὴ" "unntuak indak"]
+   ["συναναμίγνυσθαι" "bacampua jo"]
+   ["πόρνοις," "urang jaho"]],
+  10
+  [["οὐ" "indak"]
+   ["πάντως" "sapanjuahnyo"]
+   ["τοῖς" "[art.]"]
+   ["πόρνοις" "urang jaho"]
+   ["τοῦ" "[art.]"]
+   ["κόσμου" "dunia"]
+   ["τούτου" "iko"]
+   ["ἢ" "apo"]
+   ["τοῖς" "[art.]"]
+   ["πλεονέκταις" "urang loba"]
+   ["καὶ" "jo"]
+   ["ἅρπαξιν" "urang rampok"]
+   ["ἢ" "apo"]
+   ["εἰδωλολάτραις," "panyambah barhala"]
+   ["ἐπεὶ" "dek karano"]
+   ["ὠφείλετε" "kalian wajib"]
+   ["ἄρα" "kok"]
+   ["ἐκ" "dari"]
+   ["τοῦ" "[art.]"]
+   ["κόσμου" "dunia"]
+   ["ἐξελθεῖν." "kalua"]],
+  11
+  [["νυνὶ" "kini"]
+   ["δὲ" "tapi"]
+   ["ἔγραψα" "ambo alah manulih"]
+   ["ὑμῖν" "kapado kalian"]
+   ["μὴ" "unntuak indak"]
+   ["συναναμίγνυσθαι" "bacampua jo"]
+   ["ἐάν" "kalau"]
+   ["τις" "saurang"]
+   ["ἀδελφὸς" "dunsanak"]
+   ["ὀνομαζόμενος" "banamo"]
+   ["ᾖ" "adolah"]
+   ["πόρνος" "urang jaho"]
+   ["ἢ" "apo"]
+   ["πλεονέκτης" "urang loba"]
+   ["ἢ" "apo"]
+   ["εἰδωλολάτρης" "panyambah barhala"]
+   ["ἢ" "apo"]
+   ["λοίδορος" "urang panghino"]
+   ["ἢ" "apo"]
+   ["μέθυσος" "urang mabuak"]
+   ["ἢ" "apo"]
+   ["ἅρπαξ," "urang rampok"]
+   ["τῷ" "[art.]"]
+   ["τοιούτῳ" "sarupo itu"]
+   ["μηδὲ" "indak pulo"]
+   ["συνεσθίειν." "makan basamo"]],
+  12
+  [["τί" "apo"]
+   ["γάρ" "karano"]
+   ["μοι" "ambo"]
+   ["τοὺς" "[art.]"]
+   ["ἔξω" "di lua"]
+   ["κρίνειν;" "mangadili"]
+   ["οὐχὶ" "indak"]
+   ["τοὺς" "[art.]"]
+   ["ἔσω" "di dalam"]
+   ["ὑμεῖς" "kalian"]
+   ["κρίνετε;" "mangadili"]],
+  13
+  [["τοὺς" "[art.]"]
+   ["δὲ" "tapi"]
+   ["ἔξω" "di lua"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Allah"]
+   ["κρινεῖ." "ka mangadili"]
+   ["ἐξάρατε" "angkek lah"]
+   ["τὸν" "[art.]"]
+   ["πονηρὸν" "urang jahaik"]
+   ["ἐξ" "dari"]
+   ["ὑμῶν" "kalian"]
+   ["αὐτῶν." "inyo"]]}}

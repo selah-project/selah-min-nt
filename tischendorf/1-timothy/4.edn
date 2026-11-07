@@ -1,0 +1,269 @@
+{:lang :min,
+ :book :1-timothy,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τὸ" "[art.]"]
+   ["δὲ" "tapi"]
+   ["πνεῦμα" "Roh"]
+   ["ῥητῶς" "Sacaro jaleh"]
+   ["λέγει" "bakato"]
+   ["ὅτι" "bahaso"]
+   ["ἐν" "di"]
+   ["ὑστέροις" "akhir-akhir"]
+   ["καιροῖς" "wakatu"]
+   ["ἀποστήσονταί" "urang tu akan mainggakan"]
+   ["τινες" "sabagian urang"]
+   ["τῆς" "[art.]"]
+   ["πίστεως," "imanan"]
+   ["προσέχοντες" "maàgiah paratian kapado"]
+   ["πνεύμασιν" "roh-roh"]
+   ["πλάνοις" "panipu"]
+   ["καὶ" "jo"]
+   ["διδασκαλίαις" "àjaran"]
+   ["δαιμονίων," "setan-setan"]],
+  2
+  [["ἐν" "di"]
+   ["ὑποκρίσει" "kamuafiakan"]
+   ["ψευδολόγων," "urang nan mangecek dusta"]
+   ["κεκαυστηριασμένων" "urang nan alah tabakar"]
+   ["τὴν" "[art.]"]
+   ["ἰδίαν" "sandinio surang"]
+   ["συνείδησιν," "kasadaran"]],
+  3
+  [["κωλυόντων" "nan malarangan"]
+   ["γαμεῖν," "manikah"]
+   ["ἀπέχεσθαι" "indak makan"]
+   ["βρωμάτων" "makanan"]
+   ["ἃ" "nan"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Allah"]
+   ["ἔκτισεν" "alah manjadian"]
+   ["εἰς" "untuak"]
+   ["μετάλημψιν" "panarimoan"]
+   ["μετὰ" "jo"]
+   ["εὐχαριστίας" "sukuro"]
+   ["τοῖς" "dek"]
+   ["πιστοῖς" "urang nan padiah iman"]
+   ["καὶ" "jo"]
+   ["ἐπεγνωκόσι" "urang nan alah mangatahui"]
+   ["τὴν" "[art.]"]
+   ["ἀλήθειαν." "kabanaran"]],
+  4
+  [["ὅτι" "karano"]
+   ["πᾶν" "sagalonyo"]
+   ["κτίσμα" "ciktisan"]
+   ["θεοῦ" "Allah"]
+   ["καλόν," "elok"]
+   ["καὶ" "jo"]
+   ["οὐδὲν" "indak ado"]
+   ["ἀπόβλητον" "nan lai dibuang"]
+   ["μετὰ" "jo"]
+   ["εὐχαριστίας" "sukuro"]
+   ["λαμβανόμενον," "ditarimo"]],
+  5
+  [["ἁγιάζεται" "disucikan"]
+   ["γὰρ" "karano"]
+   ["διὰ" "malalui"]
+   ["λόγου" "kato"]
+   ["θεοῦ" "Allah"]
+   ["καὶ" "jo"]
+   ["ἐντεύξεως." "padoa"]],
+  6
+  [["ταῦτα" "iko"]
+   ["ὑποτιθέμενος" "mangâgâh"]
+   ["τοῖς" "kapado"]
+   ["ἀδελφοῖς" "saudaro-saudaro"]
+   ["καλὸς" "elok"]
+   ["ἔσῃ" "san barupo"]
+   ["διάκονος" "pelayan"]
+   ["Χριστοῦ" "Kristus"]
+   ["Ἰησοῦ," "Yesus"]
+   ["ἐντρεφόμενος" "dipeliajo"]
+   ["τοῖς" "jo"]
+   ["λόγοις" "kato-kato"]
+   ["τῆς" "[art.]"]
+   ["πίστεως" "imanan"]
+   ["καὶ" "jo"]
+   ["τῆς" "[art.]"]
+   ["καλῆς" "elok"]
+   ["διδασκαλίας" "àjaran"]
+   ["ᾗ" "nan"]
+   ["παρηκολούθηκας·" "san alah mangikuik"]],
+  7
+  [["τοὺς" "[art.]"]
+   ["δὲ" "tapi"]
+   ["βεβήλους" "nan indak suci"]
+   ["καὶ" "jo"]
+   ["γραώδεις" "konyol"]
+   ["μύθους" "carito-carito bohong"]
+   ["παραιτοῦ." "tolaklah"]
+   ["γύμναζε" "balatihlah"]
+   ["δὲ" "tapi"]
+   ["σεαυτὸν" "diri san surang"]
+   ["πρὸς" "untuak"]
+   ["εὐσέβειαν·" "katakwaan"]],
+  8
+  [["ἡ" "[art.]"]
+   ["γὰρ" "karano"]
+   ["σωματικὴ" "badaniah"]
+   ["γυμνασία" "balatiah"]
+   ["πρὸς" "untuak"]
+   ["ὀλίγον" "saketek"]
+   ["ἐστὶν" "adolah"]
+   ["ὠφέλιμος," "baguno"]
+   ["ἡ" "[art.]"]
+   ["δὲ" "tapi"]
+   ["εὐσέβεια" "katakwaan"]
+   ["πρὸς" "untuak"]
+   ["πάντα" "sagalo sasuatu"]
+   ["ὠφέλιμός" "baguno"]
+   ["ἐστιν," "adolah"]
+   ["ἐπαγγελίαν" "jo janji"]
+   ["ἔχουσα" "mambao"]
+   ["ζωῆς" "hiduik"]
+   ["τῆς" "[art.]"]
+   ["νῦν" "kini"]
+   ["καὶ" "jo"]
+   ["τῆς" "[art.]"]
+   ["μελλούσης." "nan ka datang"]],
+  9
+  [["πιστὸς" "dapek dipicayo"]
+   ["ὁ" "[art.]"]
+   ["λόγος" "kato"]
+   ["καὶ" "jo"]
+   ["πάσης" "sapanuah"]
+   ["ἀποδοχῆς" "panarimoan"]
+   ["ἄξιος·" "layak"]],
+  10
+  [["εἰς" "untuak"]
+   ["τοῦτο" "iko"]
+   ["γὰρ" "karano"]
+   ["κοπιῶμεν" "kito bakarajo kareh"]
+   ["καὶ" "jo"]
+   ["ἀγωνιζόμεθα," "kito baparang"]
+   ["ὅτι" "karano"]
+   ["ἠλπίκαμεν" "kito alah bapaniah"]
+   ["ἐπὶ" "kapado"]
+   ["θεῷ" "Allah"]
+   ["ζῶντι," "nan hiduik"]
+   ["ὅς" "nan"]
+   ["ἐστιν" "adolah"]
+   ["σωτὴρ" "Panjamat"]
+   ["πάντων" "sagalo"]
+   ["ἀνθρώπων," "manusia"]
+   ["μάλιστα" "tunku"]
+   ["πιστῶν." "urang nan padiah iman"]],
+  11
+  [["Παράγγελλε" "Suruihlah"]
+   ["ταῦτα" "iko"]
+   ["καὶ" "jo"]
+   ["δίδασκε." "àjakanlah"]],
+  12
+  [["μηδείς" "indak ado saurang pun"]
+   ["σου" "ang"]
+   ["τῆς" "[art.]"]
+   ["νεότητος" "mudo"]
+   ["καταφρονείτω," "pandang enteng"]
+   ["ἀλλὰ" "tapi"]
+   ["τύπος" "contoh"]
+   ["γίνου" "jadilah"]
+   ["τῶν" "[art.]"]
+   ["πιστῶν" "urang nan baíman"]
+   ["ἐν" "di dalam"]
+   ["λόγῳ," "kato"]
+   ["ἐν" "di dalam"]
+   ["ἀναστροφῇ," "lakau"]
+   ["ἐν" "di dalam"]
+   ["ἀγάπῃ," "kasih"]
+   ["ἐν" "di dalam"]
+   ["πίστει," "iman"]
+   ["ἐν" "di dalam"]
+   ["ἁγνείᾳ." "kasucian"]],
+  13
+  [["ἕως" "sampai"]
+   ["ἔρχομαι" "ambo datang"]
+   ["πρόσεχε" "tarokokkan paratian"]
+   ["τῇ" "[art.]"]
+   ["ἀναγνώσει," "pambacoan"]
+   ["τῇ" "[art.]"]
+   ["παρακλήσει," "panegehan"]
+   ["τῇ" "[art.]"]
+   ["διδασκαλίᾳ." "pangajaran"]],
+  14
+  [["μὴ" "untau"]
+   ["ἀμέλει" "abaikan"]
+   ["τοῦ" "[art.]"]
+   ["ἐν" "di dalam"]
+   ["σοὶ" "ang"]
+   ["χαρίσματος," "karunia"]
+   ["ὃ" "nan"]
+   ["ἐδόθη" "dibarikan"]
+   ["σοι" "ang"]
+   ["διὰ" "malalui"]
+   ["προφητείας" "nubuat"]
+   ["μετὰ" "basamo"]
+   ["ἐπιθέσεως" "panjapahan"]
+   ["τῶν" "[art.]"]
+   ["χειρῶν" "tangan"]
+   ["τοῦ" "[art.]"]
+   ["πρεσβυτερίου." "majelis panjantan"]],
+  15
+  [["ταῦτα" "iko"]
+   ["μελέτα," "pikirkan taruih"]
+   ["ἐν" "di dalam"]
+   ["τούτοις" "iko"]
+   ["ἴσθι," "jadilah"]
+   ["ἵνα" "supayo"]
+   ["σου" "ang"]
+   ["ἡ" "[art.]"]
+   ["προκοπὴ" "kamajuan"]
+   ["φανερὰ" "nyato"]
+   ["ᾖ" "manjadi"]
+   ["πᾶσιν." "kapado sadoalahnyo"]],
+  16
+  [["ἔπεχε" "paratianlah"]
+   ["σεαυτῷ" "diri ang surang"]
+   ["καὶ" "jo"]
+   ["τῇ" "[art.]"]
+   ["διδασκαλίᾳ·" "pangajaran"]
+   ["ἐπίμενε" "taguah taruih"]
+   ["αὐτοῖς·" "pado itu"]
+   ["τοῦτο" "iko"]
+   ["γὰρ" "karano"]
+   ["ποιῶν" "jo buek"]
+   ["καὶ" "jo"]
+   ["σεαυτὸν" "diri ang surang"]
+   ["σώσεις" "ang salamaikkan"]
+   ["καὶ" "jo"]
+   ["τοὺς" "[art.]"]
+   ["ἀκούοντάς" "urang nan mandanga"]
+   ["σου." "ang"]]}}

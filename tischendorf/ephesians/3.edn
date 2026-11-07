@@ -1,0 +1,380 @@
+{:lang :min,
+ :book :ephesians,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "54546fdaaca4db122a65fa0d197ff2cf599bbaea88517c548dcd0079ddd7b927"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z",
+  17 "2026-10-12T17:53:41.232111117Z",
+  18 "2026-10-12T17:53:41.232111117Z",
+  19 "2026-10-12T17:53:41.232111117Z",
+  20 "2026-10-12T17:53:41.232111117Z",
+  21 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τούτου" "deko karano"]
+   ["χάριν" "karano"]
+   ["ἐγὼ" "ambo"]
+   ["Παῦλος" "Paulus"]
+   ["ὁ" "[art.]"]
+   ["δέσμιος" "urang nan dibao"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Kristus"]
+   ["ὑπὲρ" "untuak"]
+   ["ὑμῶν" "sanak"]
+   ["τῶν" "[art.]"]
+   ["ἐθνῶν" "bangso-bangso"]],
+  2
+  [["εἴγε" "kok baitu"]
+   ["ἠκούσατε" "sanak alah mandanga"]
+   ["τὴν" "[art.]"]
+   ["οἰκονομίαν" "pangurusan"]
+   ["τῆς" "[art.]"]
+   ["χάριτος" "kasih karunia"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Allah"]
+   ["τῆς" "[art.]"]
+   ["δοθείσης" "nan alah dibari"]
+   ["μοι" "kapado ambo"]
+   ["εἰς" "untuak"]
+   ["ὑμᾶς," "sanak"]],
+  3
+  [["ὅτι" "bahaso"]
+   ["κατὰ" "manuruik"]
+   ["ἀποκάλυψιν" "panyingkapan"]
+   ["ἐγνωρίσθη" "alah dibuek tanamo"]
+   ["μοι" "kapado ambo"]
+   ["τὸ" "[art.]"]
+   ["μυστήριον," "rahasio"]
+   ["καθὼς" "sarahupo"]
+   ["προέγραψα" "alah ambo tulih sabalunnyo"]
+   ["ἐν" "di dalam"]
+   ["ὀλίγῳ," "singkeik"]],
+  4
+  [["πρὸς" "supayo"]
+   ["ὃ" "nan"]
+   ["δύνασθε" "sanak dapek"]
+   ["ἀναγινώσκοντες" "mambaco"]
+   ["νοῆσαι" "mamahami"]
+   ["τὴν" "[art.]"]
+   ["σύνεσίν" "pangarati-an"]
+   ["μου" "ambo"]
+   ["ἐν" "di dalam"]
+   ["τῷ" "[art.]"]
+   ["μυστηρίῳ" "rahasio"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ," "Kristus"]],
+  5
+  [["ὃ" "nan"]
+   ["ἑτέραις" "pado generasi lain"]
+   ["γενεαῖς" "generasi"]
+   ["οὐκ" "indak"]
+   ["ἐγνωρίσθη" "alah dibuek tanamo"]
+   ["τοῖς" "[art.]"]
+   ["υἱοῖς" "anak-anak"]
+   ["τῶν" "[art.]"]
+   ["ἀνθρώπων" "manusia"]
+   ["ὡς" "sarupo"]
+   ["νῦν" "kini"]
+   ["ἀπεκαλύφθη" "alah disingkapan"]
+   ["τοῖς" "kapado"]
+   ["ἁγίοις" "urang-urang suci"]
+   ["ἀποστόλοις" "rasul-rasul"]
+   ["αὐτοῦ" "Nyo"]
+   ["καὶ" "jo"]
+   ["προφήταις" "nabi-nabi"]
+   ["ἐν" "di dalam"]
+   ["πνεύματι," "Roh"]],
+  6
+  [["εἶναι" "ialah"]
+   ["τὰ" "[art.]"]
+   ["ἔθνη" "bangso-bangso"]
+   ["συνκληρονόμα" "urang sapusekako jo"]
+   ["καὶ" "jo"]
+   ["σύνσωμα" "satu badan jo"]
+   ["καὶ" "jo"]
+   ["συνμέτοχα" "urang satarimo jo"]
+   ["τῆς" "[art.]"]
+   ["ἐπαγγελίας" "janji"]
+   ["ἐν" "di dalam"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ" "Yesus"]
+   ["διὰ" "malalui"]
+   ["τοῦ" "[art.]"]
+   ["εὐαγγελίου," "kaba elok"]],
+  7
+  [["οὗ" "nan"]
+   ["ἐγενήθην" "ambo manjadi"]
+   ["διάκονος" "pelayan"]
+   ["κατὰ" "manuruik"]
+   ["τὴν" "[art.]"]
+   ["δωρεὰν" "anugerah"]
+   ["τῆς" "[art.]"]
+   ["χάριτος" "kasih karunia"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Allah"]
+   ["τῆς" "[art.]"]
+   ["δοθείσης" "nan alah dibari"]
+   ["μοι" "kapado ambo"]
+   ["κατὰ" "manuruik"]
+   ["τὴν" "[art.]"]
+   ["ἐνέργειαν" "karajo kuek"]
+   ["τῆς" "[art.]"]
+   ["δυνάμεως" "kakuatan"]
+   ["αὐτοῦ." "Nyo"]],
+  8
+  [["ἐμοὶ" "kapado ambo"]
+   ["τῷ" "[art.]"]
+   ["ἐλαχιστοτέρῳ" "paliang ketek"]
+   ["πάντων" "dari sado"]
+   ["ἁγίων" "urang-urang suci"]
+   ["ἐδόθη" "alah dibari"]
+   ["ἡ" "[art.]"]
+   ["χάρις" "kasih karunia"]
+   ["αὕτη," "iko"]
+   ["τοῖς" "kapado"]
+   ["ἔθνεσιν" "bangso-bangso"]
+   ["εὐαγγελίσασθαι" "mambao kaba elok"]
+   ["τὸ" "[art.]"]
+   ["ἀνεξιχνίαστον" "nan indak tasusuri"]
+   ["πλοῦτος" "kakayoan"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ," "Kristus"]],
+  9
+  [["καὶ" "jo"]
+   ["φωτίσαι" "mancarahan"]
+   ["τίς" "apo"]
+   ["ἡ" "[art.]"]
+   ["οἰκονομία" "pangurusan"]
+   ["τοῦ" "[art.]"]
+   ["μυστηρίου" "rahasio"]
+   ["τοῦ" "[art.]"]
+   ["ἀποκεκρυμμένου" "nan alah disimpanbunyian"]
+   ["ἀπὸ" "dari"]
+   ["τῶν" "[art.]"]
+   ["αἰώνων" "zaman-zaman"]
+   ["ἐν" "di dalam"]
+   ["τῷ" "[art.]"]
+   ["θεῷ" "Allah"]
+   ["τῷ" "nan"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "sagalo sasuatu"]
+   ["κτίσαντι," "alah manciptakan"]],
+  10
+  [["ἵνα" "supayo"]
+   ["γνωρισθῇ" "dapek dikatahui"]
+   ["νῦν" "kini"]
+   ["ταῖς" "[art.]"]
+   ["ἀρχαῖς" "panguaso-panguaso"]
+   ["καὶ" "jo"]
+   ["ταῖς" "[art.]"]
+   ["ἐξουσίαις" "kakuasoan-kakuasoan"]
+   ["ἐν" "di"]
+   ["τοῖς" "[art.]"]
+   ["ἐπουρανίοις" "tampek-tampek di langik"]
+   ["διὰ" "dek"]
+   ["τῆς" "[art.]"]
+   ["ἐκκλησίας" "jamaah"]
+   ["ἡ" "[art.]"]
+   ["πολυποίκιλος" "babagai-bagai bantuak"]
+   ["σοφία" "hikmah"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Allah"]],
+  11
+  [["κατὰ" "manuruik"]
+   ["πρόθεσιν" "rarancangan"]
+   ["τῶν" "[art.]"]
+   ["αἰώνων" "zaman-zaman"]
+   ["ἣν" "nan"]
+   ["ἐποίησεν" "Inyo alah buek"]
+   ["ἐν" "di"]
+   ["τῷ" "[art.]"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ" "Yesus"]
+   ["τῷ" "[art.]"]
+   ["κυρίῳ" "Tuhan"]
+   ["ἡμῶν," "amiak"]],
+  12
+  [["ἐν" "di"]
+   ["ᾧ" "Nan"]
+   ["ἔχομεν" "amiak punyo"]
+   ["τὴν" "[art.]"]
+   ["παρρησίαν" "kakeberanian"]
+   ["καὶ" "jo"]
+   ["προσαγωγὴν" "jalan masuak"]
+   ["ἐν" "di"]
+   ["πεποιθήσει" "kapanuahan piciayo"]
+   ["διὰ" "dek"]
+   ["τῆς" "[art.]"]
+   ["πίστεως" "iman"]
+   ["αὐτοῦ." "Nyo"]],
+  13
+  [["Διὸ" "dekarano itu"]
+   ["αἰτοῦμαι" "ambo minta"]
+   ["μὴ" "untek indak"]
+   ["ἐνκακεῖν" "manjadi lauik samuik"]
+   ["ἐν" "di"]
+   ["ταῖς" "[art.]"]
+   ["θλίψεσίν" "kasasiangan-kasasiangan"]
+   ["μου" "ambo"]
+   ["ὑπὲρ" "untuak"]
+   ["ὑμῶν," "kalian"]
+   ["ἥτις" "nan"]
+   ["ἐστὶν" "adolah"]
+   ["δόξα" "kajayoan"]
+   ["ὑμῶν." "kalian"]],
+  14
+  [["τούτου" "ko"]
+   ["χάριν" "karano"]
+   ["κάμπτω" "ambo malangkuak"]
+   ["τὰ" "[art.]"]
+   ["γόνατά" "lutuik"]
+   ["μου" "ambo"]
+   ["πρὸς" "ka"]
+   ["τὸν" "[art.]"]
+   ["πατέρα," "Apak"]],
+  15
+  [["ἐξ" "dari"]
+   ["οὗ" "Nan"]
+   ["πᾶσα" "satiok"]
+   ["πατριὰ" "kaluarga"]
+   ["ἐν" "di"]
+   ["οὐρανοῖς" "langik-langik"]
+   ["καὶ" "jo"]
+   ["ἐπὶ" "di"]
+   ["γῆς" "bumi"]
+   ["ὀνομάζεται," "dapek namonyo"]],
+  16
+  [["ἵνα" "supayo"]
+   ["δῷ" "Inyo agiah"]
+   ["ὑμῖν" "kalian"]
+   ["κατὰ" "manuruik"]
+   ["τὸ" "[art.]"]
+   ["πλοῦτος" "kakayoan"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "kajayoan"]
+   ["αὐτοῦ" "Nyo"]
+   ["δυνάμει" "dangan kakuatan"]
+   ["κραταιωθῆναι" "dikuekkan"]
+   ["διὰ" "dek"]
+   ["τοῦ" "[art.]"]
+   ["πνεύματος" "Roh"]
+   ["αὐτοῦ" "Nyo"]
+   ["εἰς" "ka"]
+   ["τὸν" "[art.]"]
+   ["ἔσω" "dalam"]
+   ["ἄνθρωπον," "diri manusia"]],
+  17
+  [["κατοικῆσαι" "tingga"]
+   ["τὸν" "[art.]"]
+   ["Χριστὸν" "Kristus"]
+   ["διὰ" "dek"]
+   ["τῆς" "[art.]"]
+   ["πίστεως" "iman"]
+   ["ἐν" "di"]
+   ["ταῖς" "[art.]"]
+   ["καρδίαις" "ati-ati"]
+   ["ὑμῶν," "kalian"]],
+  18
+  [["ἐν" "di"]
+   ["ἀγάπῃ" "kasiah"]
+   ["ἐρριζωμένοι" "bakarumbuik"]
+   ["καὶ" "jo"]
+   ["τεθεμελιωμένοι," "bajajar dasa"]
+   ["ἵνα" "supayo"]
+   ["ἐξισχύσητε" "kalian kuwaik"]
+   ["καταλαβέσθαι" "dapek tangkok"]
+   ["σὺν" "basamo"]
+   ["πᾶσιν" "sado"]
+   ["τοῖς" "[art.]"]
+   ["ἁγίοις" "urang-urang suci"]
+   ["τί" "apo"]
+   ["τὸ" "[art.]"]
+   ["πλάτος" "leba"]
+   ["καὶ" "jo"]
+   ["μῆκος" "panjang"]
+   ["καὶ" "jo"]
+   ["βάθος" "dalam"]
+   ["καὶ" "jo"]
+   ["ὕψος," "tinggi"]],
+  19
+  [["γνῶναί" "tahu"]
+   ["τε" "juo"]
+   ["τὴν" "[art.]"]
+   ["ὑπερβάλλουσαν" "labiah dari"]
+   ["τῆς" "[art.]"]
+   ["γνώσεως" "pangetahuan"]
+   ["ἀγάπην" "kasiah"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ," "Kristus"]
+   ["ἵνα" "supayo"]
+   ["πληρωθῆτε" "kalian tapenuih"]
+   ["εἰς" "ka"]
+   ["πᾶν" "sado"]
+   ["τὸ" "[art.]"]
+   ["πλήρωμα" "kapenuahan"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ." "Allah"]],
+  20
+  [["τῷ" "[art.]"]
+   ["δὲ" "tapi"]
+   ["δυναμένῳ" "nan dapek"]
+   ["ὑπὲρ" "labiah dari"]
+   ["πάντα" "sagalo"]
+   ["ποιῆσαι" "buek"]
+   ["ὑπερεκπερισσοῦ" "sangateh labiah banyak"]
+   ["ὧν" "nan ambo-sanak"]
+   ["αἰτούμεθα" "pinta"]
+   ["ἢ" "dari pado"]
+   ["νοοῦμεν" "pikia"]
+   ["κατὰ" "manuruik"]
+   ["τὴν" "[art.]"]
+   ["δύναμιν" "kakuatan"]
+   ["τὴν" "[art.]"]
+   ["ἐνεργουμένην" "nan bakarajo"]
+   ["ἐν" "di dalam"]
+   ["ἡμῖν," "diri ambo-sanak"]],
+  21
+  [["αὐτῷ" "kapado Iyo"]
+   ["ἡ" "[art.]"]
+   ["δόξα" "kamuliaan"]
+   ["ἐν" "di dalam"]
+   ["τῇ" "[art.]"]
+   ["ἐκκλησίᾳ" "jamaah"]
+   ["καὶ" "jo"]
+   ["ἐν" "di dalam"]
+   ["Χριστῷ" "Kristuih"]
+   ["Ἰησοῦ" "Isoi"]
+   ["εἰς" "sampai"]
+   ["πάσας" "sagalo"]
+   ["τὰς" "[art.]"]
+   ["γενεὰς" "angkatan"]
+   ["τοῦ" "[art.]"]
+   ["αἰῶνος" "zaman"]
+   ["τῶν" "[art.]"]
+   ["αἰώνων·" "zaman-zaman"]
+   ["ἀμήν." "amin"]]}}

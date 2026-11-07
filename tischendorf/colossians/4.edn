@@ -1,0 +1,338 @@
+{:lang :min,
+ :book :colossians,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "d6c87c2863276fb3e6984457b14cec2625b6004e27cfdd2b931c12cffb745151"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z",
+  17 "2026-10-12T17:53:41.232111117Z",
+  18 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["οἱ" "[art.]"]
+   ["κύριοι," "tuan-tuan"]
+   ["τὸ" "[art.]"]
+   ["δίκαιον" "nan bana"]
+   ["καὶ" "jo"]
+   ["τὴν" "[art.]"]
+   ["ἰσότητα" "kasamoan"]
+   ["τοῖς" "[art.]"]
+   ["δούλοις" "hamba-hamba"]
+   ["παρέχεσθε," "agiah-an kalian"]
+   ["εἰδότες" "tahu"]
+   ["ὅτι" "karano"]
+   ["καὶ" "jo"]
+   ["ὑμεῖς" "kalian"]
+   ["ἔχετε" "punyo"]
+   ["κύριον" "Tuhan"]
+   ["ἐν" "di"]
+   ["οὐρανῷ." "langik"]],
+  2
+  [["Τῇ" "[art.]"]
+   ["προσευχῇ" "samayo"]
+   ["προσκαρτερεῖτε," "batino taruih"]
+   ["γρηγοροῦντες" "jago"]
+   ["ἐν" "di"]
+   ["αὐτῇ" "inyo"]
+   ["ἐν" "jo"]
+   ["εὐχαριστίᾳ," "raso tarimo kasi"]],
+  3
+  [["προσευχόμενοι" "manyamo"]
+   ["ἅμα" "juo"]
+   ["καὶ" "jo"]
+   ["περὶ" "tantang"]
+   ["ἡμῶν," "ambo-ambo"]
+   ["ἵνα" "supayo"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Allah"]
+   ["ἀνοίξῃ" "mambukak"]
+   ["ἡμῖν" "kapado ambo-ambo"]
+   ["θύραν" "pintu"]
+   ["τοῦ" "[art.]"]
+   ["λόγου," "kato"]
+   ["λαλῆσαι" "mandabikan"]
+   ["τὸ" "[art.]"]
+   ["μυστήριον" "rahasio"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ," "Kristuih"]
+   ["δι'" "malalui"]
+   ["ὃ" "nan"]
+   ["καὶ" "jo"]
+   ["δέδεμαι," "ambo tasikoik"]],
+  4
+  [["ἵνα" "supayo"]
+   ["φανερώσω" "ambo mamuek-an nyato"]
+   ["αὐτὸ" "inyo"]
+   ["ὡς" "sarupo"]
+   ["δεῖ" "haruih"]
+   ["με" "ambo"]
+   ["λαλῆσαι." "badiro"]],
+  5
+  [["Ἐν" "di"]
+   ["σοφίᾳ" "kaarifan"]
+   ["περιπατεῖτε" "kalian bajalan"]
+   ["πρὸς" "kapado"]
+   ["τοὺς" "[art.]"]
+   ["ἔξω," "urang lua"]
+   ["τὸν" "[art.]"]
+   ["καιρὸν" "wakatu"]
+   ["ἐξαγοραζόμενοι." "mambali"]],
+  6
+  [["ὁ" "[art.]"]
+   ["λόγος" "kato"]
+   ["ὑμῶν" "kalian"]
+   ["πάντοτε" "salalu"]
+   ["ἐν" "jo"]
+   ["χάριτι," "kabaen"]
+   ["ἅλατι" "garam"]
+   ["ἠρτυμένος," "babanam"]
+   ["εἰδέναι" "tahu"]
+   ["πῶς" "baa"]
+   ["δεῖ" "haruih"]
+   ["ὑμᾶς" "kalian"]
+   ["ἑνὶ" "ciek"]
+   ["ἑκάστῳ" "masiang-masiang"]
+   ["ἀποκρίνεσθαι." "manjauik"]],
+  7
+  [["Τὰ" "[art.]"]
+   ["κατ'" "tantang"]
+   ["ἐμὲ" "ambo"]
+   ["πάντα" "sagalo"]
+   ["γνωρίσει" "inio ka mambao tahu"]
+   ["ὑμῖν" "kapado kalian"]
+   ["Τυχικὸς" "Tukhikuih"]
+   ["ὁ" "[art.]"]
+   ["ἀγαπητὸς" "nan dikasihi"]
+   ["ἀδελφὸς" "saudaro"]
+   ["καὶ" "jo"]
+   ["πιστὸς" "nan tapek ancayo"]
+   ["διάκονος" "pandai bagala"]
+   ["καὶ" "jo"]
+   ["σύνδουλος" "sarihamba"]
+   ["ἐν" "di"]
+   ["κυρίῳ," "Tuhan"]],
+  8
+  [["ὃν" "nan"]
+   ["ἔπεμψα" "ambo mangirim"]
+   ["πρὸς" "kapado"]
+   ["ὑμᾶς" "kalian"]
+   ["εἰς" "untuak"]
+   ["αὐτὸ" "nyo"]
+   ["τοῦτο," "iko"]
+   ["ἵνα" "supayo"]
+   ["γνῶτε" "kalian tau"]
+   ["τὰ" "[art.]"]
+   ["περὶ" "tantang"]
+   ["ἡμῶν" "ambo-ambo"]
+   ["καὶ" "jo"]
+   ["παρακαλέσῃ" "inio ka maagiah kateguh ati"]
+   ["τὰς" "[art.]"]
+   ["καρδίας" "ati-ati"]
+   ["ὑμῶν," "kalian"]],
+  9
+  [["σὺν" "basamo"]
+   ["Ὀνησίμῳ" "Onesimuih"]
+   ["τῷ" "[art.]"]
+   ["πιστῷ" "nan tapek ancayo"]
+   ["καὶ" "jo"]
+   ["ἀγαπητῷ" "nan dikasihi"]
+   ["ἀδελφῷ," "saudaro"]
+   ["ὅς" "nan"]
+   ["ἐστιν" "adolah"]
+   ["ἐξ" "dari"]
+   ["ὑμῶν·" "kalian"]
+   ["πάντα" "sagalo"]
+   ["ὑμῖν" "kapado kalian"]
+   ["γνωρίσουσιν" "inyo ka mambao tahu"]
+   ["τὰ" "[art.]"]
+   ["ὧδε." "di siko"]],
+  10
+  [["Ἀσπάζεται" "manyapo"]
+   ["ὑμᾶς" "kalian"]
+   ["Ἀρίσταρχος" "Aristarkuih"]
+   ["ὁ" "[art.]"]
+   ["συναιχμάλωτός" "saitiapo tapuih"]
+   ["μου," "ambo"]
+   ["καὶ" "jo"]
+   ["Μᾶρκος" "Markuih"]
+   ["ὁ" "[art.]"]
+   ["ἀνεψιὸς" "minantu"]
+   ["Βαρναβᾶ" "Barnaba"]
+   ["περὶ" "tantang"]
+   ["οὗ" "nan"]
+   ["ἐλάβετε" "kalian alah manarimo"]
+   ["ἐντολάς," "parentah"]
+   ["ἐὰν" "kok"]
+   ["ἔλθῃ" "inio datang"]
+   ["πρὸς" "kapado"]
+   ["ὑμᾶς" "kalian"]
+   ["δέξασθε" "tarimalah"]
+   ["αὐτόν," "inyo"]],
+  11
+  [["καὶ" "jo"]
+   ["Ἰησοῦς" "Isus"]
+   ["ὁ" "[art.]"]
+   ["λεγόμενος" "banamo"]
+   ["Ἰοῦστος," "Iustus"]
+   ["οἱ" "[art.]"]
+   ["ὄντες" "ado"]
+   ["ἐκ" "dari"]
+   ["περιτομῆς" "sunnat"]
+   ["οὗτοι" "urang tu"]
+   ["μόνοι" "saurang-saurangnyo sajo"]
+   ["συνεργοὶ" "kawan karajo"]
+   ["εἰς" "untuak"]
+   ["τὴν" "[art.]"]
+   ["βασιλείαν" "karajoan"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Allah"]
+   ["οἵτινες" "nan"]
+   ["ἐγενήθησάν" "manjadi"]
+   ["μοι" "untuak ambo"]
+   ["παρηγορία." "kabaiban"]],
+  12
+  [["ἀσπάζεται" "manyalamaki"]
+   ["ὑμᾶς" "kalian"]
+   ["Ἐπαφρᾶς" "Epafras"]
+   ["ὁ" "[art.]"]
+   ["ἐξ" "dari"]
+   ["ὑμῶν," "kalian"]
+   ["δοῦλος" "amba"]
+   ["Χριστοῦ" "Kristus"]
+   ["Ἰησοῦ," "Isus"]
+   ["πάντοτε" "salalu"]
+   ["ἀγωνιζόμενος" "bajuang"]
+   ["ὑπὲρ" "untuak"]
+   ["ὑμῶν" "kalian"]
+   ["ἐν" "dalam"]
+   ["ταῖς" "[art.]"]
+   ["προσευχαῖς," "sumbayang-sumbayang"]
+   ["ἵνα" "supayo"]
+   ["σταθῆτε" "kalian tagak"]
+   ["τέλειοι" "sampurna"]
+   ["καὶ" "jo"]
+   ["πεπληροφορημένοι" "tapuaskapuih"]
+   ["ἐν" "dalam"]
+   ["παντὶ" "sado"]
+   ["θελήματι" "kamauan"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ." "Allah"]],
+  13
+  [["μαρτυρῶ" "Ambo manjadi saksi"]
+   ["γὰρ" "karano"]
+   ["αὐτῷ" "inyo"]
+   ["ὅτι" "bahaso"]
+   ["ἔχει" "punyo"]
+   ["πολὺν" "dak banyak"]
+   ["πόνον" "kasiahan"]
+   ["ὑπὲρ" "untuak"]
+   ["ὑμῶν" "kalian"]
+   ["καὶ" "jo"]
+   ["τῶν" "urang-urang"]
+   ["ἐν" "di"]
+   ["Λαοδικίᾳ" "Laodikia"]
+   ["καὶ" "jo"]
+   ["τῶν" "urang-urang"]
+   ["ἐν" "di"]
+   ["Ἱεραπόλει." "Hierapolis"]],
+  14
+  [["ἀσπάζεται" "manyalamaki"]
+   ["ὑμᾶς" "kalian"]
+   ["Λουκᾶς" "Lukas"]
+   ["ὁ" "[art.]"]
+   ["ἰατρὸς" "dokter"]
+   ["ὁ" "[art.]"]
+   ["ἀγαπητὸς" "nan tapandai"]
+   ["καὶ" "jo"]
+   ["Δημᾶς." "Dimas"]],
+  15
+  [["ἀσπάσασθε" "Salamahkanlah"]
+   ["τοὺς" "urang-urang"]
+   ["ἐν" "di"]
+   ["Λαοδικίᾳ" "Laodikia"]
+   ["ἀδελφοὺς" "dunsanak-dunsanak"]
+   ["καὶ" "jo"]
+   ["Νυμφᾶν" "Nimfas"]
+   ["καὶ" "jo"]
+   ["τὴν" "[art.]"]
+   ["κατ'" "manuruik"]
+   ["οἶκον" "rumah"]
+   ["αὐτῶν" "mereka"]
+   ["ἐκκλησίαν." "jamaah"]],
+  16
+  [["καὶ" "Jo"]
+   ["ὅταν" "kok"]
+   ["ἀναγνωσθῇ" "alah dibacoan"]
+   ["παρ'" "di"]
+   ["ὑμῖν" "kadutoan kalian"]
+   ["ἡ" "[art.]"]
+   ["ἐπιστολή," "surat"]
+   ["ποιήσατε" "buweklah"]
+   ["ἵνα" "supayo"]
+   ["καὶ" "juo"]
+   ["ἐν" "di"]
+   ["τῇ" "[art.]"]
+   ["Λαοδικέων" "urang Laodikia"]
+   ["ἐκκλησίᾳ" "jamaah"]
+   ["ἀναγνωσθῇ," "dibacoan"]
+   ["καὶ" "jo"]
+   ["τὴν" "[art.]"]
+   ["ἐκ" "dari"]
+   ["Λαοδικίας" "Laodikia"]
+   ["ἵνα" "supayo"]
+   ["καὶ" "juo"]
+   ["ὑμεῖς" "kalian"]
+   ["ἀναγνῶτε." "mambaco"]],
+  17
+  [["καὶ" "Jo"]
+   ["εἴπατε" "katokanlah"]
+   ["Ἀρχίππῳ," "kapado Arkhipus"]
+   ["βλέπε" "caliaklah"]
+   ["τὴν" "[art.]"]
+   ["διακονίαν" "palelayanan"]
+   ["ἣν" "nan"]
+   ["παρέλαβες" "nan alah san dau tariokek"]
+   ["ἐν" "dalam"]
+   ["κυρίῳ," "Tuhan"]
+   ["ἵνα" "supayo"]
+   ["αὐτὴν" "ininyo"]
+   ["πληροῖς." "sauranglaui"]],
+  18
+  [["Ὁ" "[art.]"]
+   ["ἀσπασμὸς" "salam"]
+   ["τῇ" "dengan"]
+   ["ἐμῇ" "ambo surang"]
+   ["χειρὶ" "tangan"]
+   ["Παύλου." "Paulus"]
+   ["μνημονεύετέ" "ingeiklah"]
+   ["μου" "ambo"]
+   ["τῶν" "urang-urang"]
+   ["δεσμῶν." "rando"]
+   ["ἡ" "[art.]"]
+   ["χάρις" "anugerah"]
+   ["μεθ'" "basamo"]
+   ["ὑμῶν." "kalian"]]}}
